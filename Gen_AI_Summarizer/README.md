@@ -12,7 +12,7 @@ To create this project follow the below steps:
 4. After creating the method add below in integration request tab:
     { "prompt": $input.json('$.prompt') }
 5. And finally deploy the API.
-6. Now copy the invoke endpoint url and paste in simple_fronend.py file
+6. Now copy the invoke endpoint url and paste in simple_frontend.py file
 7. Now create a simple frontend using streamlit using the code in simple_frontend.py. Commands to create frontend:
     - python -m venv venv (Create python env)
     - pip install streamlit (Installing streamlit)
