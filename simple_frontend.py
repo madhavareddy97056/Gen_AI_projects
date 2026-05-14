@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import json
 
-st.set_page_config(page_title="Wind Turbine SME Assistant | Enterprise", page_icon="⚡", layout="wide")
+st.set_page_config(page_title="Summerizer Assistant | Enterprise", page_icon="⚡", layout="wide")
 
 st.markdown("""
 <style>
